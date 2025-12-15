@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  multi-agent-app:
+    build: 
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./outputs:/app/outputs
+      - ./chroma_db:/app/chroma_db
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

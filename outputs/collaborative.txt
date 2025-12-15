@@ -1,0 +1,7 @@
+Query: Compare CNNs and Transformers and recommend which is better.
+
+Response:
+📚 From Memory (similarity: 0.70):
+🔍 Research Findings:
+Topic: computational efficiency. Contains 4 subtopics with detailed information.
+(Confidence: 0.85)

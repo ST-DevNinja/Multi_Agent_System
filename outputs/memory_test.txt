@@ -1,0 +1,7 @@
+Query: What did we discuss about neural networks earlier?
+
+Response:
+📚 From Memory (similarity: 0.70):
+🔍 Research Findings:
+Neural Networks: 15 types including Feedforward Neural Networks (FNN), Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Units (GRU). Applications: Computer Vision (CNNs), Natural Language Processing (RNNs, Transformers), Speech Recognition. Key concepts: Backpropagation for training, Activation functions (ReLU, Sigmoid, Tanh), Loss functions (Cross-entropy, MSE).
+(Confidence: 0.95)

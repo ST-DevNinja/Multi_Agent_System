@@ -1,0 +1,54 @@
+"""
+MULTI_AGENT_SYSTEM/
+│
+├── agents/
+│   ├── __pycache__/
+│   ├── analysis_agent.py
+│   ├── coordinator.py
+│   ├── memory_agent.py
+│   └── research_agent.py
+│
+├── data/
+│   ├── documents.json
+│   └── faiss.index
+│
+├── docker/
+│   ├── docker-compose.yml
+│   └── Dockerfile
+│
+├── models/
+│   ├── __pycache__/
+│   ├── memory_record.py
+│   └── task.py
+│
+├── outputs/
+│   ├── collaborative.txt
+│   ├── complex_query.txt
+│   ├── memory_test.txt
+│   ├── multi_step.txt
+│   └── simple_query.txt
+│
+├── utils/
+│   ├── __pycache__/
+│   ├── logger.py
+│   ├── vector_store.py
+│
+├── app.py
+├── clean_vector_store.py
+├── knowledge_base.py
+├── knowledge_utils.py
+├── main.py
+├── setup_large_kb.py
+├── test_system.py
+│
+├── README.md
+├── requirements.txt
+└── structure.txt
+
+"""
+
+
+
+
+# Run this after saving the files
+py clean_vector_store.py && py test_system.py && py main.py
